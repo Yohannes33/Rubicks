@@ -1,0 +1,12 @@
+# Build / IDE
+/build/
+/bin/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/*.vcxproj*
+/.vs/
+
+# OS
+Thumbs.db
+*.log

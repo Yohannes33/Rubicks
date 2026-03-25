@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "name": "Emscripten",
+      "compilerPath": "C:/Users/Netsi/Rubicks/emsdk/upstream/bin/clang++.exe",
+      "intelliSenseMode": "linux-clang-x64",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "includePath": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/core",
+        "${workspaceFolder}/wasm",
+        "${workspaceFolder}/emsdk/upstream/emscripten/cache/sysroot/include",
+        "${workspaceFolder}/emsdk/upstream/emscripten/cache/sysroot/include/compat",
+        "${workspaceFolder}/emsdk/upstream/emscripten/system/include"
+      ],
+      "defines": [
+        "__EMSCRIPTEN__"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}",
+          "${workspaceFolder}/core",
+          "${workspaceFolder}/wasm",
+          "${workspaceFolder}/emsdk/upstream/emscripten/cache/sysroot/include"
+        ]
+      }
+    }
+  ],
+  "version": 4
+}
